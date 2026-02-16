@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    background-color: #F8FAFC;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* מסגרת כללית */
+#root {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #cbd5e1;
+    padding: 15px;              /* רווח מכל צד */
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+
+
+/* כרטיס */
+.dashboard-card {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 100%; /* מבטיח שהכרטיס יתפרס על כל הרוחב הזמין */
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: visible;
+}
+
+/* כרטיס על כל הרוחב */
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* כותרת */
+.app-header {
+    /* 1. Make it behave like a normal block element */
+    position: relative;
+    display: block;
+
+    /* 2. Match the width of the container (same as the inner div) */
+    width: 100%;
+    box-sizing: border-box; /* Vital: prevents padding from breaking the 100% width */
+
+    /* 3. Add spacing below it so it doesn't touch the chart */
+    margin: 0 0 20px 0;
+
+    /* 4. Keep your visual styling */
+    color: #1e293b;
+    font-size: 30px;
+    text-align: center;
+    background: rgba(169, 169, 169, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+
+    /* 5. REMOVE the old centering hacks - they are no longer needed */
+    /* top: ... (remove) */
+    /* left: ... (remove) */
+    /* transform: ... (remove) */
+}
+
+.robot-image {
+    width: 111px;
+    height: auto;
+    position: absolute;
+    right: 66px;
+    top: 77%;
+    bottom: auto;
+    pointer-events: none;  /* מאפשר לחיצות לעבור דרך התמונה */
+    z-index: 1;            /* מוודא שהיא לא בשכבה גבוהה מדי */
+}
+
+.simple-bubble-below b{
+    color: #f43f5e;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.simple-bubble-below {
+    color: #333333;
+    position: relative;
+    background: #ffffff;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    text-align: right;
+    direction: rtl;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* המשולש הקטן שמצביע ימינה  */
+.simple-bubble-below::before {
+    content: '';
+    position: absolute;
+    top: 30%; /* גובה הבועה */
+    right: -12px; /* מוציא את המשולש מחוץ לדופן הימנית */
+    transform: translateY(-50%);
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 12px solid black;
+}
+
+.btn1{
+    background-color: #b0c4de;
+    margin: 40px auto;
+    padding: 14px 32px;
+}
+
+.chart-wrapper,
+.chart-wrapper * {
+    outline: none !important;
+}
+
+.robot-step-3 {
+    top: 96%;
+}
+
+.btn3 {
+    background-color: #b0c4de;
+    margin: 40px 40px;
+    padding: 14px 32px;
+    align-self: flex-start;
+}
